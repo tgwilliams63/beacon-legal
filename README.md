@@ -1,1 +1,1 @@
-Privacy policy and SMS terms for the Beacon messaging program, operated by Beacon Test, Travis.
+Privacy policy and SMS terms for the Beacon Test messaging program, operated by Beacon Test, Travis.
