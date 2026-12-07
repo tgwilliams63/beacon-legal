@@ -13,24 +13,49 @@
 <p class="meta">Beacon Test. How people agree to receive Beacon Test text messages.</p>
 
 <h2>How people opt in</h2>
-<p>People register for a Beacon Test event on the event's registration web form. They enter their name and email, and can add a mobile number. When they add a number, an optional checkbox appears. It starts unticked, and registration works without ticking it. Only people who tick it get text messages.</p>
-<p>The checkbox reads, with links to the terms and privacy policy under it:</p>
+<p>People opt in on Beacon Test's website, in one of three ways. Each is optional and shows the same consent wording, as an unticked box or a yes or no question. Nothing is texted to a number before it opts in, apart from the one-time code in the third way, which the person asks for by ticking the box.</p>
+<p>The consent wording, with links to the terms and privacy policy:</p>
 <blockquote>Text me event info, registration updates and reminders from Beacon Test. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.<br><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></blockquote>
 <p>Agreeing to how registration details are used is a separate checkbox. Texting consent is never a condition of registering.</p>
+<p>The website runs on a private test server, so the pictures below are screenshots of it with test data.</p>
 
-<h2>The registration form</h2>
-<p>The form runs on a private test server, so these are screenshots of it with test data.</p>
+<h2>1. Event registration form</h2>
+<p>People register for an event on its registration form. They enter their name and email, and can add a mobile number. When they add a number, the text message checkbox appears. It starts unticked, and registration works without ticking it. Only people who tick it get text messages.</p>
 <figure>
-<img src="images/optin-form.png" width="338" height="880" alt="Beacon Test registration form with name, email and mobile phone fields, and the optional text message checkbox ticked, with Terms and Privacy links under it">
-<figcaption>The registration form after a person typed a mobile number and ticked the text message box.</figcaption>
+<img src="images/optin-form-unticked.png" width="338" height="880" alt="Beacon Test registration form with name, email and mobile phone filled in, and the optional text message checkbox unticked, with Terms and Privacy links under it">
+<figcaption>The registration form after a person typed a mobile number. The text message box starts unticked.</figcaption>
 </figure>
 <figure>
 <img src="images/optin-after-submit.png" width="1280" height="900" alt="Event page after submitting the form, showing a Registered notice: You're registered. We've sent a confirmation with your check-in code.">
 <figcaption>What the person sees after submitting the form.</figcaption>
 </figure>
 
+<h2>2. Signing up in the website's chat</h2>
+<p>The events assistant on the website can sign a person up for an event. Before it saves anything, it asks whether it can text reminders to the number, shows the same wording and links, and the person answers yes or no. Only a yes opts in.</p>
+<figure>
+<img src="images/optin-chat-question.png" width="420" height="900" alt="Events assistant chat asking: Can we text reminders about this event to the number ending 0142? followed by the consent wording, Terms and Privacy links, and Reply YES or NO">
+<figcaption>The assistant asks before any texts, with the consent wording and links.</figcaption>
+</figure>
+
+<h2>3. Continue on your phone</h2>
+<p>A person chatting on the website can move the chat to text. They type their mobile number and tick the same unticked box, then Beacon Test texts a one-time code to prove the number is theirs. Without the tick, no code is sent. Entering the code records the opt-in and the chat continues by text.</p>
+<p>The code text reads:</p>
+<blockquote>Beacon Test: Your code to continue your chat by text is 123456. It expires in 10 minutes. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</blockquote>
+<figure>
+<img src="images/optin-phone-card.png" width="420" height="900" alt="Continue on your phone card in the events assistant, with a mobile number field, the text message checkbox unticked with the consent wording, Terms and Privacy links, and a Text me a code button">
+<figcaption>The Continue on your phone card. The box starts unticked.</figcaption>
+</figure>
+<figure>
+<img src="images/optin-phone-code.png" width="420" height="900" alt="Continue on your phone card asking for the code texted to the number ending 0142, with a Confirm button">
+<figcaption>The person enters the code texted to their number.</figcaption>
+</figure>
+<figure>
+<img src="images/optin-phone-continued.png" width="420" height="900" alt="Events assistant chat showing: Continued on your phone: we texted the number ending 0142. Reply to that text to keep going.">
+<figcaption>After the code, the chat continues by text.</figcaption>
+</figure>
+
 <h2>Confirmation text message</h2>
-<p>A person who ticks the box gets this text before any other:</p>
+<p>A number that opts in, any of these ways, gets this text before any other:</p>
 <blockquote>Beacon Test: You're signed up for event texts. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</blockquote>
 
 <h2>Help and opting out</h2>
