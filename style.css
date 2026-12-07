@@ -5,6 +5,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-appl
 main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
 h1{font-size:1.9rem;line-height:1.25;margin:0 0 4px}
 h2{font-size:1.15rem;margin:32px 0 8px}
+h3{font-size:1rem;margin:20px 0 6px}
 p,li{margin:0 0 10px}
 ul{padding-left:22px}
 a{color:var(--accent)}
