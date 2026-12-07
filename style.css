@@ -12,3 +12,7 @@ a{color:var(--accent)}
 nav{border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:28px}
 nav a{margin-right:16px;text-decoration:none;font-weight:600}
 footer{border-top:1px solid var(--line);margin-top:40px;padding-top:12px;color:var(--muted);font-size:.9rem}
+figure{margin:16px 0 24px}
+figure img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+figcaption{color:var(--muted);font-size:.9rem;margin-top:6px}
+blockquote{margin:8px 0 16px;padding:10px 14px;border-left:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:4px}

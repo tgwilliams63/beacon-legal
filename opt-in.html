@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text message opt-in | Beacon Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">Beacon Test</a><a href="opt-in.html">Opt-in</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<h1>Text message opt-in</h1>
+<p class="meta">Beacon Test. How people agree to receive Beacon Test text messages.</p>
+
+<h2>How people opt in</h2>
+<p>People register for a Beacon Test event on the event's registration web form. They enter their name and email, and can add a mobile number. When they add a number, an optional checkbox appears. It starts unticked, and registration works without ticking it. Only people who tick it get text messages.</p>
+<p>The checkbox reads, with links to the terms and privacy policy under it:</p>
+<blockquote>Text me event info, registration updates and reminders from Beacon Test. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.<br><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></blockquote>
+<p>Agreeing to how registration details are used is a separate checkbox. Texting consent is never a condition of registering.</p>
+
+<h2>The registration form</h2>
+<p>The form runs on a private test server, so these are screenshots of it with test data.</p>
+<figure>
+<img src="images/optin-form.png" width="338" height="880" alt="Beacon Test registration form with name, email and mobile phone fields, and the optional text message checkbox ticked, with Terms and Privacy links under it">
+<figcaption>The registration form after a person typed a mobile number and ticked the text message box.</figcaption>
+</figure>
+<figure>
+<img src="images/optin-after-submit.png" width="1280" height="900" alt="Event page after submitting the form, showing a Registered notice: You're registered. We've sent a confirmation with your check-in code.">
+<figcaption>What the person sees after submitting the form.</figcaption>
+</figure>
+
+<h2>Confirmation text message</h2>
+<p>A person who ticks the box gets this text before any other:</p>
+<blockquote>Beacon Test: You're signed up for event texts. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</blockquote>
+
+<h2>Help and opting out</h2>
+<p>Replying HELP returns:</p>
+<blockquote>Beacon Test: event texts for events you registered for. Msg &amp; data rates may apply. Reply STOP to opt out. Help: support@trihelix.dev</blockquote>
+<p>Replying STOP stops all texts, with one message confirming it. Replying START opts back in.</p>
+
+<h2>More</h2>
+<p>See the <a href="terms.html">SMS and messaging terms</a> and the <a href="privacy.html">privacy policy</a>. Contact: <a href="mailto:support@trihelix.dev">support@trihelix.dev</a>.</p>
+<footer>Beacon Test</footer>
+</main>
+</body>
+</html>
